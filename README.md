@@ -1,6 +1,5 @@
 <div align="center">
-  <h1>Hola, soy Jordan Carvajal 👋</h1>
-  <p><strong>Ingeniero en Informática · Full Stack Developer · AI &amp; Vibecoding</strong></p>
+  <img src="./assets/banner.jpg" alt="Jordan Carvajal - Ingeniero en Informática · Full Stack Developer" width="100%" />
 
   <a href="https://jcarvajal.pages.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%7C+Python%2C+Astro+%26+React;AI-Assisted+Development+%26+Vibecoding+Builder;Construyendo+productos+reales+desde+Santiago%2C+Chile" alt="Typing SVG" /></a>
 
