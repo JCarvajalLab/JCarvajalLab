@@ -1,20 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=210&section=header&text=Jordan%20Carvajal&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Ingeniero%20en%20Inform%C3%A1tica%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20AI%20%26%20Vibecoding&descAlignY=60&descSize=16&animation=fadeIn" alt="Jordan Carvajal - Banner" width="100%" />
+  <h1>Hola, soy Jordan Carvajal 👋</h1>
+  <p><strong>Ingeniero en Informática · Full Stack Developer · AI &amp; Vibecoding</strong></p>
 
-  <a href="https://jcarvajal.pages.dev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%7C+Python%2C+Astro+%26+React;AI-Assisted+Development+%26+Vibecoding+Builder;Construyendo+productos+reales+desde+Santiago%2C+Chile" alt="Typing SVG" />
-  </a>
+  <a href="https://jcarvajal.pages.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full+Stack+Developer+%7C+Python%2C+Astro+%26+React;AI-Assisted+Development+%26+Vibecoding+Builder;Construyendo+productos+reales+desde+Santiago%2C+Chile" alt="Typing SVG" /></a>
 
   <p>
-    <a href="https://jcarvajal.pages.dev">
-      <img src="https://img.shields.io/badge/Portafolio%20Web-0EA5E9?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portafolio Web" />
-    </a>
-    <a href="https://www.linkedin.com/in/jcarvajallab/">
-      <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://github.com/JCarvajalLab">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
+    <a href="https://jcarvajal.pages.dev"><img src="https://img.shields.io/badge/Portafolio%20Web-0EA5E9?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portafolio Web" /></a>
+    <a href="https://www.linkedin.com/in/jcarvajallab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/JCarvajalLab"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/Disponible-Proyectos%20%26%20Empleo%20TI-10B981?style=for-the-badge" alt="Disponible para proyectos y empleo TI" />
   </p>
 </div>
@@ -157,6 +150,4 @@
 
 <div align="center">
   <p><strong>¿Tienes un proyecto o una oportunidad en mente? Conversemos en <a href="https://www.linkedin.com/in/jcarvajallab/">LinkedIn</a> o revisa mi <a href="https://jcarvajal.pages.dev">portafolio</a>.</strong></p>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=120&section=footer" alt="Footer" width="100%" />
 </div>
